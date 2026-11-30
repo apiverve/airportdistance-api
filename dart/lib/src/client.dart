@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/airportdistance?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [iata1] (required) - The IATA code of the first airport (e.g. JFK)
-/// * [iata2] (required) - The IATA code of the second airport (e.g. LAX)
+/// * [iata1] (required) - The IATA code of the first airport (e.g. JFK); a city code such as NYC uses that city's primary airport
+/// * [iata2] (required) - The IATA code of the second airport (e.g. LAX); a city code such as LON uses that city's primary airport
 class AirportdistanceClient {
   final String apiKey;
   final String baseUrl;
