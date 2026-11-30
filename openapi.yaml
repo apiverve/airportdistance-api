@@ -30,14 +30,18 @@ paths:
           schema:
             type: string
           required: true
-          description: The IATA code of the first airport (e.g. JFK)
+          description: >-
+            The IATA code of the first airport (e.g. JFK); a city code such as
+            NYC uses that city's primary airport
           example: JFK
         - name: iata2
           in: query
           schema:
             type: string
           required: true
-          description: The IATA code of the second airport (e.g. LAX)
+          description: >-
+            The IATA code of the second airport (e.g. LAX); a city code such as
+            LON uses that city's primary airport
           example: LAX
       responses:
         '200':
